@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="pink">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Alasan Kenapa Aku Sayang Ufa ✨</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display, Lora & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..600;1,400..600&family=Playfair+Display:ital,wght@0,500..700;1,500..700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Variabel Tema Warna (Soft Pink, Blue, White, Black) */
+        :root, [data-theme="pink"] {
+            --bg-gradient: radial-gradient(circle at top right, #ffe4ec 0%, #fff5f7 45%, #fdf2f4 100%);
+            --card-bg: rgba(255, 255, 255, 0.88);
+            --card-border: rgba(244, 114, 182, 0.25);
+            --card-shadow: 0 20px 45px -12px rgba(219, 39, 119, 0.14);
+            --text-primary: #4a1d32;
+            --text-secondary: #834761;
+            --text-muted: #b07a91;
+            --accent-primary: #db2777;
+            --accent-hover: #be185d;
+            --accent-soft: #fce7f3;
+            --pill-bg: rgba(255, 255, 255, 0.7);
+            --pill-active-bg: #db2777;
+            --pill-active-text: #ffffff;
+            --particle-color: #f472b6;
+            --glow-color: rgba(244, 114, 182, 0.22);
+        }
+
+        [data-theme="blue"] {
+            --bg-gradient: radial-gradient(circle at top left, #e0f2fe 0%, #f0f9ff 48%, #f8fafc 100%);
+            --card-bg: rgba(255, 255, 255, 0.90);
+            --card-border: rgba(56, 189, 248, 0.28);
+            --card-shadow: 0 20px 45px -12px rgba(14, 116, 144, 0.13);
+            --text-primary: #0f2942;
+            --text-secondary: #3b5978;
+            --text-muted: #7693b0;
+            --accent-primary: #0284c7;
+            --accent-hover: #0369a1;
+            --accent-soft: #e0f2fe;
+            --pill-bg: rgba(255, 255, 255, 0.72);
+            --pill-active-bg: #0284c7;
+            --pill-active-text: #ffffff;
+            --particle-color: #38bdf8;
+            --glow-color: rgba(56, 189, 248, 0.2);
+        }
+
+        [data-theme="white"] {
+            --bg-gradient: linear-gradient(145deg, #ffffff 0%, #faf9f6 50%, #f3f2ee 100%);
+            --card-bg: #ffffff;
+            --card-border: #e5e2dc;
+            --card-shadow: 0 18px 40px -15px rgba(28, 25, 23, 0.08);
+            --text-primary: #1c1917;
+            --text-secondary: #57534e;
+            --text-muted: #a8a29e;
+            --accent-primary: #292524;
+            --accent-hover: #0c0a09;
+            --accent-soft: #f5f5f4;
+            --pill-bg: #f5f5f4;
+            --pill-active-bg: #1c1917;
+            --pill-active-text: #ffffff;
+            --particle-color: #d6c5a9;
+            --glow-color: rgba(214, 197, 169, 0.25);
+        }
+
+        [data-theme="black"] {
+            --bg-gradient: radial-gradient(circle at top center, #1e1b24 0%, #111015 55%, #09090b 100%);
+            --card-bg: rgba(24, 24, 29, 0.85);
+            --card-border: rgba(232, 203, 168, 0.18);
+            --card-shadow: 0 25px 55px -12px rgba(0, 0, 0, 0.7);
+            --text-primary: #f7efe5;
+            --text-secondary: #c7bdb1;
+            --text-muted: #7e766d;
+            --accent-primary: #e2be92;
+            --accent-hover: #f0d3ae;
+            --accent-soft: rgba(226, 190, 146, 0.12);
+            --pill-bg: rgba(39, 39, 46, 0.75);
+            --pill-active-bg: #e2be92;
+            --pill-active-text: #141210;
+            --particle-color: #e2be92;
+            --glow-color: rgba(226, 190, 146, 0.15);
+        }
+
+        /* Base Styling & Transisi Halus */
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-primary);
+            min-height: 100dvh;
+            transition: background 0.55s ease, color 0.4s ease;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .font-serif-display {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        .font-serif-quote {
+            font-family: 'Lora', Georgia, serif;
+        }
+
+        /* Ambient Background Glow */
+        .ambient-orb {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(75px);
+            background: var(--glow-color);
+            pointer-events: none;
+            z-index: 0;
+            transition: background 0.6s ease;
+        }
+
+        /* Main Card Styling */
+        .reason-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            box-shadow: var(--card-shadow);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            transition: background 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease, transform 0.3s ease;
+        }
+
+        /* Animasi Pergantian Teks Alasan */
+        .quote-transition {
+            transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .quote-exit {
+            opacity: 0;
+            transform: translateY(-10px) scale(0.98);
+        }
+
+        .quote-enter {
+            opacity: 0;
+            transform: translateY(12px) scale(0.98);
+        }
+
+        /* Theme Switcher Pills */
+        .theme-pill {
+            background: var(--pill-bg);
+            color: var(--text-secondary);
+            border: 1px solid var(--card-border);
+            transition: all 0.25s ease;
+        }
+
+        .theme-pill.active {
+            background: var(--pill-active-bg);
+            color: var(--pill-active-text);
+            border-color: transparent;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Primary Button */
+        .btn-primary {
+            background: var(--accent-primary);
+            color: var(--pill-active-text);
+            transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.96);
+        }
+
+        /* Secondary Action Buttons */
+        .btn-subtle {
+            background: var(--accent-soft);
+            color: var(--text-primary);
+            transition: all 0.2s ease;
+        }
+
+        .btn-subtle:active {
+            transform: scale(0.94);
+        }
+
+        /* Floating Particles Animation */
+        @keyframes floatUpFade {
+            0% {
+                opacity: 0;
+                transform: translateY(0) scale(0.5) rotate(0deg);
+            }
+            20% {
+                opacity: 0.95;
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-110px) scale(1.15) rotate(22deg);
+            }
+        }
+
+        .floating-particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 40;
+            color: var(--particle-color);
+            animation: floatUpFade 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Heart Beat Animation on Save */
+        @keyframes popHeart {
+            0% { transform: scale(1); }
+            45% { transform: scale(1.35); }
+            100% { transform: scale(1); }
+        }
+
+        .heart-pop {
+            animation: popHeart 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* Custom Scrollbar for Favorites Modal */
+        .custom-scroll::-webkit-scrollbar {
+            width: 5px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: var(--card-border);
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="flex flex-col justify-between items-center px-4 py-5 sm:py-8 selection:bg-pink-200 selection:text-pink-900">
+
+    <!-- Ambient Glow Orbs -->
+    <div class="ambient-orb w-72 h-72 -top-16 -right-16"></div>
+    <div class="ambient-orb w-80 h-80 -bottom-24 -left-20"></div>
+
+    <!-- Header & Theme Switcher -->
+    <header class="w-full max-w-md z-10 flex flex-col items-center gap-4">
+        <!-- Top Bar: Theme Pills + Favorites Trigger -->
+        <div class="w-full flex items-center justify-between gap-2">
+            <!-- 4 Color Theme Pills -->
+            <div class="flex items-center gap-1.5 p-1 rounded-full reason-card" role="group" aria-label="Pilih Tema Warna">
+                <button onclick="setTheme('pink')" data-theme-btn="pink" class="theme-pill active flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs cursor-pointer">
+                    <span class="w-2.5 h-2.5 rounded-full bg-pink-400 border border-white/60"></span>
+                    <span>Pink</span>
+                </button>
+                <button onclick="setTheme('blue')" data-theme-btn="blue" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs cursor-pointer">
+                    <span class="w-2.5 h-2.5 rounded-full bg-sky-400 border border-white/60"></span>
+                    <span>Blue</span>
+                </button>
+                <button onclick="setTheme('white')" data-theme-btn="white" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs cursor-pointer">
+                    <span class="w-2.5 h-2.5 rounded-full bg-stone-100 border border-stone-400"></span>
+                    <span>White</span>
+                </button>
+                <button onclick="setTheme('black')" data-theme-btn="black" class="theme-pill flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs cursor-pointer">
+                    <span class="w-2.5 h-2.5 rounded-full bg-zinc-900 border border-amber-200/70"></span>
+                    <span>Black</span>
+                </button>
+            </div>
+
+            <!-- Saved Favorites Drawer Trigger -->
+            <button onclick="toggleFavoritesModal(true)" class="reason-card relative flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-medium cursor-pointer hover:opacity-90 active:scale-95 transition" aria-label="Lihat Favorit">
+                <svg class="w-4 h-4 fill-current" style="color: var(--accent-primary);" viewBox="0 0 24 24">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+                <span id="favCountBadge" class="font-semibold">0</span>
+            </button>
+        </div>
+
+        <!-- Title Block -->
+        <div class="text-center mt-2">
+            <p class="text-[11px] uppercase tracking-[0.2em] font-semibold mb-1.5" style="color: var(--text-muted);">
+                Catatan Kecil Untuk Ufa
+            </p>
+            <h1 class="font-serif-display text-2xl sm:text-3xl font-semibold tracking-tight leading-snug">
+                Hal-Hal yang Bikin Aku<br>Selalu Bersyukur Punya Kamu
+            </h1>
+        </div>
+    </header>
+
+    <!-- Main Interactive Card -->
+    <main class="w-full max-w-md my-auto py-5 z-10">
+        <div class="reason-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between min-h-[340px] sm:min-h-[370px] relative overflow-hidden">
+            
+            <!-- Card Top Metadata: Counter & Category Tag -->
+            <div class="flex items-center justify-between gap-2 pb-4 border-b" style="border-color: var(--card-border);">
+                <button onclick="openJumpModal()" class="text-xs font-medium tracking-wide flex items-center gap-1.5 px-2.5 py-1 rounded-full btn-subtle cursor-pointer" title="Ketuk untuk lompat ke nomor alasan tertentu">
+                    <span id="reasonCounter">Alasan #1 dari 364</span>
+                    <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+                    </svg>
+                </button>
+                <span id="reasonCategory" class="text-[11px] font-medium px-2.5 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent-primary);">
+                    Pulang & Rumah
+                </span>
+            </div>
+
+            <!-- Card Center Quote -->
+            <div class="my-auto py-6 flex flex-col items-center text-center">
+                <div class="mb-3 opacity-35" style="color: var(--accent-primary);">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                    </svg>
+                </div>
+
+                <p id="reasonText" class="quote-transition font-serif-quote text-lg sm:text-xl leading-relaxed font-normal px-1">
+                    Memuat alasan manis untuk Ufa...
+                </p>
+            </div>
+
+            <!-- Card Bottom Controls -->
+            <div class="pt-4 border-t flex flex-col gap-3" style="border-color: var(--card-border);">
+                <!-- Primary Next Button -->
+                <button id="nextReasonBtn" onclick="generateNextReason(event)" class="btn-primary w-full py-3.5 px-5 rounded-2xl font-medium text-sm sm:text-base flex items-center justify-center gap-2 shadow-sm cursor-pointer">
+                    <span>Alasan Berikutnya</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                    </svg>
+                </button>
+
+                <!-- Secondary Mini Actions: Save Favorite & Copy -->
+                <div class="grid grid-cols-2 gap-2.5">
+                    <button id="favoriteBtn" onclick="toggleFavoriteCurrent()" class="btn-subtle py-2.5 px-3 rounded-xl text-xs font-medium flex items-center justify-center gap-1.5 cursor-pointer">
+                        <svg id="favIcon" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                        <span id="favBtnLabel">Simpan Favorit</span>
+                    </button>
+
+                    <button onclick="copyCurrentReason()" class="btn-subtle py-2.5 px-3 rounded-xl text-xs font-medium flex items-center justify-center gap-1.5 cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                        </svg>
+                        <span id="copyBtnLabel">Salin Teks</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Signature -->
+    <footer class="w-full max-w-md text-center z-10 pb-1">
+        <p class="text-xs tracking-wide" style="color: var(--text-muted);">
+            Dibuat khusus untuk <span class="font-semibold" style="color: var(--text-secondary);">Ufa (Tufatul Maidah)</span>, dengan penuh sayang — <span class="font-semibold" style="color: var(--text-secondary);">Gozi</span>
+        </p>
+    </footer>
+
+    <!-- Toast Notification (Pengganti alert) -->
+    <div id="toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full text-xs font-medium shadow-lg opacity-0 pointer-events-none transition-all duration-300 translate-y-2" style="background: var(--text-primary); color: var(--card-bg);">
+        Tersalin ke clipboard
+    </div>
+
+    <!-- Favorites Drawer / Modal -->
+    <div id="favoritesModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-black/45 backdrop-blur-xs transition-opacity">
+        <div class="reason-card w-full max-w-md rounded-t-3xl sm:rounded-3xl p-6 max-h-[82dvh] flex flex-col shadow-2xl">
+            <div class="flex items-center justify-between pb-3 border-b" style="border-color: var(--card-border);">
+                <div>
+                    <h2 class="font-serif-display text-lg font-semibold">Favorit Ufa ❤️</h2>
+                    <p class="text-xs" style="color: var(--text-muted);">Kumpulan alasan yang paling kamu suka</p>
+                </div>
+                <button onclick="toggleFavoritesModal(false)" class="p-2 rounded-full btn-subtle cursor-pointer" aria-label="Tutup">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="favoritesList" class="my-4 overflow-y-auto custom-scroll flex flex-col gap-3 pr-1">
+                <!-- Daftar favorit akan dirender via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Jump / Search Modal (1 - 364) -->
+    <div id="jumpModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-black/45 backdrop-blur-xs transition-opacity">
+        <div class="reason-card w-full max-w-md rounded-t-3xl sm:rounded-3xl p-6 max-h-[82dvh] flex flex-col shadow-2xl">
+            <div class="flex items-center justify-between pb-3 border-b" style="border-color: var(--card-border);">
+                <div>
+                    <h2 class="font-serif-display text-lg font-semibold">Jelajahi 364 Alasan ✨</h2>
+                    <p class="text-xs" style="color: var(--text-muted);">Ketik nomor (1–364) atau kata kunci kenangan</p>
+                </div>
+                <button onclick="closeJumpModal()" class="p-2 rounded-full btn-subtle cursor-pointer" aria-label="Tutup">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Search / Jump Input -->
+            <div class="mt-3 flex gap-2">
+                <input id="jumpSearchInput" type="text" oninput="filterJumpList()" placeholder="Cari nomor (misal: 100) atau kata (misal: kopi, doa)..." class="w-full px-3.5 py-2.5 rounded-xl text-xs border outline-none transition" style="background: var(--accent-soft); border-color: var(--card-border); color: var(--text-primary);">
+            </div>
+
+            <div class="mt-2 flex items-center justify-between text-[11px]" style="color: var(--text-muted);">
+                <span id="seenProgressText">Sudah dibaca: 1 / 364 alasan</span>
+                <button onclick="resetProgress()" class="underline cursor-pointer hover:opacity-80">Reset Progres</button>
+            </div>
+
+            <div id="jumpResultsList" class="mt-3 overflow-y-auto custom-scroll flex flex-col gap-2 pr-1">
+                <!-- Hasil pencarian / daftar 364 alasan -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 364 Alasan Unik, Hangat, dan Personal untuk Ufa (Tufatul Maidah) dari Gozi
+        const reasonsData = [
+            { id: 1, category: "Pulang & Rumah", text: "Karena sama kamu, definisi 'pulang' itu bukan soal alamat rumah, tapi setiap kali aku duduk di sebelahmu dan cerita soal hari ini." },
+            { id: 2, category: "Keseharian", text: "Cara kamu merhatiin hal-hal kecil yang kadang aku sendiri lupa—dari jadwal makan sampai barangku yang sering ketinggalan." },
+            { id: 3, category: "Senyummu", text: "Senyum kamu pas lagi ketawa lepas gara-gara hal receh; seketika capek seharian rasanya langsung luntur." },
+            { id: 4, category: "Dukungan", text: "Kamu selalu jadi orang pertama yang bikin aku tenang pas pikiran lagi penuh, tanpa pernah menghakimi atau menggurui." },
+            { id: 5, category: "Ketulusan", text: "Hati kamu yang lembut dan tulus banget pas memperlakukan orang-orang di sekitar, bikin aku makin bangga punya istri seperti kamu." },
+            { id: 6, category: "Momen Sederhana", text: "Jalan berdua tanpa tujuan jelas cuma buat cari jajanan atau ngopi sebentar aja selalu jadi momen favoritku dalam seminggu." },
+            { id: 7, category: "Sabar & Dewasa", text: "Cara kamu tetap sabar dan ngajak ngobrol baik-baik bahkan di saat kita lagi sama-sama capek." },
+            { id: 8, category: "Kehadiranmu", text: "Cuma dengan kamu ada di satu ruangan yang sama—meski masing-masing lagi sibuk—suasananya udah terasa jauh lebih hangat." },
+            { id: 9, category: "Cerita Kita", text: "Antusiasme kamu setiap kali nyeritain sesuatu yang bikin kamu senang; matamu selalu berbinar dan aku suka banget ngelihatnya." },
+            { id: 10, category: "Rasa Syukur", text: "Dari sekian banyak doa yang pernah aku langitkan, dipertemukan dan dipersatukan sama Tufatul Maidah adalah jawaban terbaiknya." },
+            { id: 11, category: "Kenyamanan", text: "Sama kamu, aku nggak perlu pura-pura kuat atau jaim. Aku bisa jadi diri sendiri sepenuhnya dan tetap merasa diterima." },
+            { id: 12, category: "Perhatian Kecil", text: "Pesan singkat dari kamu di tengah jam kerja yang nanya hal sederhana, tapi cukup buat bikin mood-ku naik lagi." },
+            { id: 13, category: "Partner Hidup", text: "Kamu bukan cuma pasangan, tapi juga teman diskusi terbaik, teman makan paling seru, dan partner hidup yang paling bisa diandalkan." },
+            { id: 14, category: "Keanggunan", text: "Kamu selalu punya cara buat terlihat cantik dan menenangkan, bahkan di hari-hari paling santai pas kita cuma di rumah aja." },
+            { id: 15, category: "Semangat", text: "Melihat kamu berjuang dan berusaha melakukan yang terbaik di setiap peranmu selalu bikin aku termotivasi buat jadi suami yang lebih baik." },
+            { id: 16, category: "Tawa Kita", text: "Candaan-candaan internal kita berdua yang orang lain nggak bakal paham, tapi selalu sukses bikin kita ketawa bareng." },
+            { id: 17, category: "Ketenangan", text: "Suara kamu pas lagi ngobrol santai sebelum tidur itu selalu jadi pengantar istirahat paling menenangkan buatku." },
+            { id: 18, category: "Pengertian", text: "Kamu bisa baca suasana hatiku cuma dari nada bicaraku, bahkan sebelum aku sempat cerita apa-apa." },
+            { id: 19, category: "Masa Depan", text: "Setiap kali ngebayangin rencana masa depan, nggak ada satu pun skenario yang terasa lengkap kalau nggak ada kamu di dalamnya." },
+            { id: 20, category: "Ketangguhan", text: "Di balik sikapmu yang manis dan lembut, kamu punya ketangguhan yang luar biasa setiap kali menghadapi keadaan." },
+            { id: 21, category: "Kuliner Bareng", text: "Ekspresi bahagia kamu pas makanan yang kamu pengenin akhirnya datang—hal sesederhana itu aja udah bikin aku ikut senang." },
+            { id: 22, category: "Doa", text: "Aku tahu nama aku selalu ada di dalam doa-doa baikmu, sebagaimana namamu nggak pernah absen di setiap doaku." },
+            { id: 23, category: "Kepercayaan", text: "Rasa percaya yang kamu kasih ke aku bikin aku selalu pengin menjaga amanah itu sebaik-baiknya." },
+            { id: 24, category: "Perjalanan", text: "Setiap tempat baru yang kita datangi selalu punya cerita seru, bukan karena tempatnya, tapi karena aku jalaninya bareng kamu." },
+            { id: 25, category: "Keseharian", text: "Hal-hal kecil kayak ngerapihin kerah bajuku atau ngingetin hal sepele nunjukin betapa besarnya sayang kamu lewat tindakan." },
+            { id: 26, category: "Kejujuran", text: "Kamu selalu jujur sama perasaanmu, bikin hubungan kita terasa sehat, hangat, dan jauh dari tebak-tebakan yang melelahkan." },
+            { id: 27, category: "Hari Ini & Nanti", text: "Karena mencintai kamu bukan cuma keputusan sekali seumur hidup, tapi pilihan yang selalu dengan senang hati aku ulang setiap pagi." },
+            { id: 28, category: "Untuk Ufa", text: "Singkatnya, Ufa: hidupku terasa jauh lebih utuh, terarah, dan penuh warna sejak ada kamu di sisiku." },
+            { id: 29, category: "Pagi Hari", text: "Momen bangun tidur dan sadar bahwa orang pertama yang aku lihat di awal hari adalah kamu." },
+            { id: 30, category: "Ketulusan", text: "Kamu nggak pernah ngitung-ngitung kebaikan yang udah kamu lakuin buat kita berdua." },
+            { id: 31, category: "Gaya Bicara", text: "Cara kamu milih kata-kata yang halus pas lagi ngasih masukan, bikin aku gampang nerima tanpa merasa digurui." },
+            { id: 32, category: "Momen Sederhana", text: "Duduk berdua di motor atau mobil sambil dengerin lagu favorit dan nyanyi bareng tanpa peduli suara fals." },
+            { id: 33, category: "Perhatian Kecil", text: "Kamu selalu hafal makanan atau minuman apa yang lagi nggak boleh aku konsumsi pas kondisi badanku lagi kurang fit." },
+            { id: 34, category: "Dukungan", text: "Pas aku lagi ragu sama langkah yang mau aku ambil, kalimat 'Aku percaya sama kamu' dari kamu selalu jadi penguat paling ampuh." },
+            { id: 35, category: "Tawa Kita", text: "Cara kamu nutup mulut pas ketawa terlalu kencang, selalu kelihatan manis banget di mataku." },
+            { id: 36, category: "Kenyamanan", text: "Diam berdua sama kamu nggak pernah terasa canggung; bahkan keheningan pun terasa nyaman." },
+            { id: 37, category: "Keseharian", text: "Bagaimana kamu bikin suasana rumah yang sederhana terasa hidup, rapi, dan selalu bikin kangen pengin cepat pulang." },
+            { id: 38, category: "Sabar & Dewasa", text: "Kamu tahu kapan harus ngajak diskusi serius dan kapan waktunya cuma dengerin tanpa banyak komentar." },
+            { id: 39, category: "Rasa Syukur", text: "Setiap kali ngelihat kamu lagi fokus ngerjain sesuatu, aku sering diem-diem mikir, 'Beruntung banget aku bisa nikah sama dia.'" },
+            { id: 40, category: "Kuliner Bareng", text: "Kebiasaan kita bagi dua porsi makanan cuma karena kamu pengin nyobain menu lain tapi takut nggak habis." },
+            { id: 41, category: "Kehadiranmu", text: "Genggaman tangan kamu setiap kali kita nyebrang jalan atau jalan di tempat ramai, selalu ngasih rasa tenang." },
+            { id: 42, category: "Ketangguhan", text: "Kamu jarang ngeluh soal hal-hal berat, tapi selalu berusaha nyari jalan keluarnya bareng-bareng." },
+            { id: 43, category: "Cerita Kita", text: "Ingatan kamu yang tajam soal tanggal-tanggal kecil dan kejadian lucu yang pernah kita lewatin dulu." },
+            { id: 44, category: "Keanggunan", text: "Aura tenang yang kamu bawa ke mana pun kamu pergi, bikin orang di sekitarmu ikut merasa nyaman." },
+            { id: 45, category: "Partner Hidup", text: "Kita bisa ngebahas hal-hal receh sampai obrolan mendalam soal masa depan dalam satu waktu yang sama." },
+            { id: 46, category: "Perhatian Kecil", text: "Kamu selalu pastiin aku udah minum air putih yang cukup di tengah kesibukanku." },
+            { id: 47, category: "Ketenangan", text: "Tatapan mata kamu pas lagi dengerin aku cerita panjang lebar, seolah-olah ceritaku adalah hal paling penting hari itu." },
+            { id: 48, category: "Momen Sederhana", text: "Nemenin kamu belanja bulanan sambil milih-milih camilan kesukaan ternyata jauh lebih seru daripada jalan-jalan mahal." },
+            { id: 49, category: "Doa", text: "Cara kamu ngingetin aku buat nggak ninggalin ibadah dan selalu bersyukur di kondisi apa pun." },
+            { id: 50, category: "Untuk Ufa", text: "Kamu ngajarin aku kalau cinta yang dewasa itu bukan tentang yang paling ramai, tapi yang paling konsisten hadir." },
+            { id: 51, category: "Senyummu", text: "Ekspresi wajah kamu pas baru bangun tidur yang masih ngantuk tapi tetap nyapa aku dengan senyum tipis." },
+            { id: 52, category: "Keseharian", text: "Cara kamu nyiapin segala keperluan sebelum kita bepergian jauh, sampai detail paling kecil pun nggak kelewat." },
+            { id: 53, category: "Ketulusan", text: "Kamu selalu senang ikut ngerayain keberhasilan kecilku, seolah-olah itu juga pencapaianmu sendiri." },
+            { id: 54, category: "Dukungan", text: "Kamu nggak pernah ngebanding-bandingin hidup kita sama orang lain, dan selalu ngehargain setiap proses yang lagi aku jalanin." },
+            { id: 55, category: "Tawa Kita", text: "Momen pas kita sama-sama nggak bisa nahan ketawa di situasi yang seharusnya serius." },
+            { id: 56, category: "Pulang & Rumah", text: "Bau parfum atau wangi khas kamu yang nempel di baju, selalu sukses bikin kangen pas kita lagi berjauhan." },
+            { id: 57, category: "Kuliner Bareng", text: "Rekomendasi tempat makan dari kamu yang hampir nggak pernah gagal bikin kita pengin balik lagi." },
+            { id: 58, category: "Sabar & Dewasa", text: "Kamu selalu berusaha nurunin ego lebih dulu supaya obrolan kita tetap adem dan nggak berlarut-larut." },
+            { id: 59, category: "Perjalanan", text: "Foto-foto candid kamu di galeri HP-ku yang selalu jadi pemandangan favorit setiap kali aku buka galeri." },
+            { id: 60, category: "Kepercayaan", text: "Kamu ngasih ruang buat aku tetap punya waktu buat diri sendiri tanpa pernah merasa curiga berlebihan." },
+            { id: 61, category: "Perhatian Kecil", text: "Tangan kamu yang langsung ngecek dahi atau leherku setiap kali aku bilang badan agak meriang." },
+            { id: 62, category: "Cerita Kita", text: "Cara kamu nyeritain ulang kejadian lucu di kantor atau di jalan dengan ekspresi yang hidup banget." },
+            { id: 63, category: "Kenyamanan", text: "Bisa istirahat dengan kepala bersandar di bahumu setelah hari yang panjang dan melelahkan." },
+            { id: 64, category: "Semangat", text: "Rasa ingin tahu kamu yang tinggi bikin kamu selalu mau belajar hal-hal baru dan berkembang bareng aku." },
+            { id: 65, category: "Momen Sederhana", text: "Hujan-hujanan ringan atau neduh bareng di pinggir jalan sambil nunggu reda dan ngobrol ngalor-ngidul." },
+            { id: 66, category: "Keanggunan", text: "Kesederhanaan kamu yang justru bikin pesonamu kelihatan jauh lebih elegan dan nggak dibuat-buat." },
+            { id: 67, category: "Partner Hidup", text: "Sama kamu, urusan yang tadinya kelihatan rumit selalu punya cara buat diurai pelan-pelan." },
+            { id: 68, category: "Rasa Syukur", text: "Setiap malam sebelum tidur, aku selalu bersyukur karena hari ini ditutup dengan kamu yang masih ada di sebelahku." },
+            { id: 69, category: "Kejujuran", text: "Kamu selalu terbuka kalau ada sesuatu yang mengganjal di hati, jadi kita nggak pernah numpuk salah paham." },
+            { id: 70, category: "Keseharian", text: "Kebiasaan kamu nge-chat 'Kabari kalau udah sampai ya' yang kelihatan simpel tapi penuh rasa peduli." },
+            { id: 71, category: "Tawa Kita", text: "Panggilan-panggilan sayang dan kode rahasia kita berdua yang selalu bikin suasana langsung cair." },
+            { id: 72, category: "Ketangguhan", text: "Cara kamu tetap tersenyum dan nguatin aku bahkan pas kamu sendiri lagi ngerasa lelah." },
+            { id: 73, category: "Kuliner Bareng", text: "Momen masak bareng di dapur meski ujung-ujungnya lebih banyak ngobrol dan bercandanya daripada masaknya." },
+            { id: 74, category: "Dukungan", text: "Kamu selalu ngingetin aku buat istirahat pas aku terlalu tenggelam sama kerjaan." },
+            { id: 75, category: "Masa Depan", text: "Obrolan kita soal pengin punya rumah yang kayak gimana, pengin jalan-jalan ke mana, dan menua bareng." },
+            { id: 76, category: "Kehadiranmu", text: "Pelukan kamu yang selalu pas waktunya—nggak perlu banyak kata, tapi langsung bikin hati lega." },
+            { id: 77, category: "Perhatian Kecil", text: "Kamu selalu ingat ukuran baju, sepatu, dan hal-hal favoritku tanpa perlu aku kasih tahu berulang kali." },
+            { id: 78, category: "Sabar & Dewasa", text: "Cara kamu menyikapi perbedaan pendapat kita dengan kepala dingin dan hati yang lapang." },
+            { id: 79, category: "Senyummu", text: "Lesung atau garis senyum di wajahmu setiap kali kamu bener-bener lagi bahagia." },
+            { id: 80, category: "Untuk Ufa", text: "Tufatul Maidah adalah bukti nyata bahwa hal-hal terbaik dalam hidup datang di waktu yang paling tepat." },
+            { id: 81, category: "Momen Sederhana", text: "Nonton film atau serial bareng di akhir pekan sambil selimutan dan ngemil bareng." },
+            { id: 82, category: "Ketulusan", text: "Kebaikan hati kamu ke keluarga kedua belah pihak yang bikin semua orang sayang sama kamu." },
+            { id: 83, category: "Ketenangan", text: "Nada suara kamu pas lagi nenangin aku waktu aku lagi panik atau terburu-buru." },
+            { id: 84, category: "Perjalanan", text: "Semua rute jalan yang pernah kita lewatin berdua, yang sekarang tiap kali aku lewatin sendirian pasti langsung keinget kamu." },
+            { id: 85, category: "Keseharian", text: "Cara kamu ngerapihin barang-barangku yang berantakan tanpa ngomel panjang lebar." },
+            { id: 86, category: "Partner Hidup", text: "Kamu selalu bisa jadi penyeimbang pas aku lagi terlalu impulsif ngambil keputusan." },
+            { id: 87, category: "Doa", text: "Ketenangan yang aku rasain setiap kali kita ibadah bareng dan saling mendoakan." },
+            { id: 88, category: "Cerita Kita", text: "Jejak chat lama kita dari awal kenal sampai sekarang yang kalau dibaca ulang masih bikin senyum-senyum sendiri." },
+            { id: 89, category: "Kuliner Bareng", text: "Antusiasme kamu kalau diajak jajan kaki lima di malam hari." },
+            { id: 90, category: "Keanggunan", text: "Cara kamu membawa diri di depan orang banyak—ramah, sopan, dan selalu bikin aku bangga berdiri di sebelahmu." },
+            { id: 91, category: "Perhatian Kecil", text: "Kamu selalu pastiin baterai HP atau barang pentingku udah keisi sebelum aku keluar rumah." },
+            { id: 92, category: "Kenyamanan", text: "Nggak ada tempat yang lebih nyaman buat istirahat selain di samping kamu." },
+            { id: 93, category: "Tawa Kita", text: "Ekspresi kaget lucu kamu pas aku kasih kejutan kecil yang nggak kamu duga." },
+            { id: 94, category: "Dukungan", text: "Kamu selalu jadi pendengar setia untuk semua ide-ide random yang tiba-tiba muncul di kepalaku." },
+            { id: 95, category: "Semangat", text: "Disiplin dan ketelitian kamu dalam ngerjain tanggung jawabmu sehari-hari." },
+            { id: 96, category: "Pulang & Rumah", text: "Sambutan hangat kamu setiap kali aku baru buka pintu rumah." },
+            { id: 97, category: "Sabar & Dewasa", text: "Kamu nggak pernah ungkit-ungkit kesalahan lama yang udah kita selesaikan bareng." },
+            { id: 98, category: "Rasa Syukur", text: "Memiliki kamu bikin aku sadar kalau kebahagiaan sejati itu ternyata sangat sederhana." },
+            { id: 99, category: "Momen Sederhana", text: "Ngobrolin hal-hal random jam 12 malam pas sebenarnya kita berdua udah ngantuk berat." },
+            { id: 100, category: "Untuk Ufa", text: "Di alasan ke-100 ini, aku cuma mau bilang: terima kasih udah lahir, tumbuh, dan milih berjalan bareng aku, Ufa." },
+            { id: 101, category: "Keseharian", text: "Cara kamu milihin baju atau warna yang cocok buat aku pakai di acara tertentu." },
+            { id: 102, category: "Ketulusan", text: "Empati kamu yang tinggi setiap kali ngelihat orang lain lagi kesusahan." },
+            { id: 103, category: "Senyummu", text: "Mata kamu yang ikut menyipit manis setiap kali kamu ketawa tulus." },
+            { id: 104, category: "Perjalanan", text: "Pengalaman nyasar bareng pas lagi jalan-jalan tapi malah nemu tempat makan atau pemandangan bagus." },
+            { id: 105, category: "Perhatian Kecil", text: "Kamu selalu ngingetin aku buat pakai jaket atau bawa payung kalau cuaca mulai mendung." },
+            { id: 106, category: "Ketenangan", text: "Sentuhan lembut tangan kamu di punggung atau lenganku pas kita lagi jalan beriringan." },
+            { id: 107, category: "Partner Hidup", text: "Cara kita saling ngisi kekurangan masing-masing tanpa saling menyalahkan." },
+            { id: 108, category: "Kuliner Bareng", text: "Kebiasaan kamu nyuapin aku makanan enak pas tanganku lagi sibuk nyetir atau megang barang." },
+            { id: 109, category: "Kejujuran", text: "Ketulusan ekspresi wajah kamu yang nggak pernah bisa bohong kalau lagi senang atau lagi capek." },
+            { id: 110, category: "Masa Depan", text: "Rasa optimis yang muncul setiap kali aku mikirin masa depan kita berdua." },
+            { id: 111, category: "Dukungan", text: "Kamu selalu percaya sama potensi yang aku punya, bahkan di saat aku sendiri lagi kurang pede." },
+            { id: 112, category: "Momen Sederhana", text: "Sarapan bareng di pagi hari meski cuma menu praktis tapi rasanya selalu istimewa." },
+            { id: 113, category: "Sabar & Dewasa", text: "Kebijaksanaan kamu pas ngasih sudut pandang baru dari masalah yang lagi aku hadapi." },
+            { id: 114, category: "Kehadiranmu", text: "Rasa aman yang selalu muncul setiap kali aku tahu kamu ada di jangkauanku." },
+            { id: 115, category: "Tawa Kita", text: "Stiker-stiker lucu yang sering kamu kirim di chat yang selalu bikin aku senyum di tengah kerjaan." },
+            { id: 116, category: "Keanggunan", text: "Cara kamu tersenyum ramah ke orang lain yang nunjukin betapa hangatnya kepribadianmu." },
+            { id: 117, category: "Keseharian", text: "Detail kecil di rumah yang kamu tata dengan rapi dan penuh selera." },
+            { id: 118, category: "Ketangguhan", text: "Kemampuan kamu buat tetap tenang di situasi yang mendadak berubah dari rencana awal." },
+            { id: 119, category: "Perhatian Kecil", text: "Kamu selalu nyimpenin bagian makanan favoritku khusus buat aku." },
+            { id: 120, category: "Rasa Syukur", text: "Setiap detik yang aku habiskan bareng kamu nggak pernah terasa sia-sia." },
+            { id: 121, category: "Cerita Kita", text: "Cara kita ngerayain momen-momen kecil dengan cara yang sederhana tapi penuh makna." },
+            { id: 122, category: "Kenyamanan", text: "Nggak perlu jaga image soal penampilan pas lagi di rumah—kita tetap saling sayang apa adanya." },
+            { id: 123, category: "Doa", text: "Keyakinan kita berdua bahwa segala urusan bakal dimudahkan selama kita jalanin dengan niat baik." },
+            { id: 124, category: "Kuliner Bareng", text: "Momen berburu takjil atau makanan manis bareng sambil diskusi mau beli apa lagi." },
+            { id: 125, category: "Partner Hidup", text: "Kamu adalah partner terbaik untuk berbagi beban sekaligus melipatgandakan kebahagiaan." },
+            { id: 126, category: "Senyummu", text: "Senyum lega kamu setelah urusan yang bikin kamu kepikiran akhirnya selesai dengan baik." },
+            { id: 127, category: "Momen Sederhana", text: "Duduk santai sore hari sambil ngobrolin hal-hal ringan yang terjadi seharian." },
+            { id: 128, category: "Perhatian Kecil", text: "Kamu selalu peka kalau aku lagi butuh ditemani atau lagi butuh waktu sejenak buat tenang." },
+            { id: 129, category: "Kepercayaan", text: "Komunikasi kita yang selalu terbuka bikin nggak ada jarak di antara kita berdua." },
+            { id: 130, category: "Untuk Ufa", text: "Kamu bikin aku paham kenapa lagu-lagu cinta terdengar masuk akal." },
+            { id: 131, category: "Keseharian", text: "Kebiasaan kamu ngecek ulang pintu dan kompor sebelum tidur demi keamanan kita berdua." },
+            { id: 132, category: "Dukungan", text: "Apresiasi kecil dari kamu—sekadar ucapan 'Makasih ya udah kerja keras hari ini'—yang bikin semua capek hilang." },
+            { id: 133, category: "Tawa Kita", text: "Cara kita saling goda dengan hal-hal kecil yang nggak pernah bikin sakit hati." },
+            { id: 134, category: "Perjalanan", text: "Playlist lagu di perjalanan yang selalu berhasil bikin suasana hati kita berdua kompak." },
+            { id: 135, category: "Ketulusan", text: "Kamu nggak pernah pelit ngasih pujian tulus ke orang lain." },
+            { id: 136, category: "Ketenangan", text: "Kehadiran kamu yang otomatis nurunin level stresku setelah hari yang sibuk." },
+            { id: 137, category: "Sabar & Dewasa", text: "Cara kamu ngingetin kesalahanku dengan penuh kasih sayang tanpa menjatuhkan harga diriku." },
+            { id: 138, category: "Kuliner Bareng", text: "Wajah puas kamu setelah minum minuman favorit pas cuaca lagi panas-panasnya." },
+            { id: 139, category: "Pulang & Rumah", text: "Karena di mana pun kita berada, selama ada Ufa, di situlah rumahku." },
+            { id: 140, category: "Semangat", text: "Ketekunan kamu dalam mengejar hal-hal baik yang kamu impikan." },
+            { id: 141, category: "Perhatian Kecil", text: "Kamu selalu tahu kalau aku lagi lapar bahkan sebelum aku ngomong." },
+            { id: 142, category: "Keanggunan", text: "Tutur kata kamu yang santun dan enak didengar siapa pun yang ngobrol sama kamu." },
+            { id: 143, category: "Momen Sederhana", text: "Jalan kaki santai sore-sore sambil gandengan tangan dan ngobrolin hal-hal kecil." },
+            { id: 144, category: "Partner Hidup", text: "Kita punya tujuan hidup yang sejalan dan saling mendukung satu sama lain." },
+            { id: 145, category: "Rasa Syukur", text: "Aku bersyukur atas setiap liku jalan yang ngebawa aku sampai ke titik bersama kamu." },
+            { id: 146, category: "Kenyamanan", text: "Bisa tertidur nyenyak cuma karena ngerasa tenang ada kamu di sampingku." },
+            { id: 147, category: "Cerita Kita", text: "Semua kenangan lucu pas awal-awal kita baru belajar memahami kebiasaan masing-masing." },
+            { id: 148, category: "Ketangguhan", text: "Kamu selalu punya cara buat ngelihat sisi positif bahkan di hari yang kurang berjalan mulus." },
+            { id: 149, category: "Doa", text: "Harapan-harapan baik yang selalu kita langitkan bareng untuk keluarga kecil kita." },
+            { id: 150, category: "Untuk Ufa", text: "Setengah perjalanan dari 364 alasan ini pun rasanya belum cukup buat ngerangkum betapa berharganya kamu." },
+            { id: 151, category: "Keseharian", text: "Cara kamu menata jadwal dan keperluan kita supaya semuanya berjalan tertib." },
+            { id: 152, category: "Senyummu", text: "Senyum malu-malu kamu pas aku muji penampilanmu secara tiba-tiba." },
+            { id: 153, category: "Perhatian Kecil", text: "Kamu selalu nyiapin obat atau vitamin pas ngerasa daya tahan tubuhku lagi turun." },
+            { id: 154, category: "Tawa Kita", text: "Momen pas kita sama-sama salah paham soal hal sepele terus ketawa bareng pas sadar." },
+            { id: 155, category: "Dukungan", text: "Kamu selalu berdiri di baris paling depan buat ngebelain dan dukung aku." },
+            { id: 156, category: "Kuliner Bareng", text: "Kebiasaan kita review makanan habis nyobain tempat makan baru kayak kritikus kuliner." },
+            { id: 157, category: "Sabar & Dewasa", text: "Kamu nggak pernah terburu-buru ngambil kesimpulan sebelum dengerin penjelasan lengkapnya." },
+            { id: 158, category: "Kehadiranmu", text: "Kehangatan tangan kamu pas lagi genggam tanganku di ruangan yang dingin." },
+            { id: 159, category: "Masa Depan", text: "Bayangan kita berdua tetap gandengan tangan dan saling ngetawain hal receh sampai tua nanti." },
+            { id: 160, category: "Ketulusan", text: "Kamu selalu memperlakukan semua orang dengan hormat tanpa mandang status." },
+            { id: 161, category: "Momen Sederhana", text: "Nemenin kamu milih-milih barang lucu meski ujung-ujungnya nggak jadi beli." },
+            { id: 162, category: "Kejujuran", text: "Rasa aman karena tahu kamu selalu apa adanya di depanku." },
+            { id: 163, category: "Perjalanan", text: "Setiap foto berdua yang selalu berhasil nangkep kebahagiaan tulus di mata kita." },
+            { id: 164, category: "Keseharian", text: "Suara langkah kaki kamu di rumah yang selalu bikin suasana terasa hidup." },
+            { id: 165, category: "Partner Hidup", text: "Kita bisa jadi tim yang solid dalam ngadepin urusan apa pun." },
+            { id: 166, category: "Ketenangan", text: "Cara kamu ngeredain emosiku cuma lewat tatapan mata yang teduh." },
+            { id: 167, category: "Perhatian Kecil", text: "Kamu selalu ingat cerita-cerita kecil yang pernah aku sampein berminggu-minggu lalu." },
+            { id: 168, category: "Rasa Syukur", text: "Nggak ada satu hari pun yang berlalu tanpa rasa syukur karena punya kamu." },
+            { id: 169, category: "Keanggunan", text: "Sikap tenang dan anggun kamu saat berhadapan dengan situasi yang ramai." },
+            { id: 170, category: "Kenyamanan", text: "Bisa jadi versi paling jujur dari diriku sendiri setiap kali bareng kamu." },
+            { id: 171, category: "Kuliner Bareng", text: "Ekspresi semangat kamu kalau diajak makan makanan berkuah hangat pas lagi hujan." },
+            { id: 172, category: "Dukungan", text: "Kalimat penyemangat dari kamu yang selalu tepat sasaran pas aku lagi ngerasa buntu." },
+            { id: 173, category: "Tawa Kita", text: "Kelakuan-kelakuan spontan kamu pas lagi mood bagus yang selalu sukses bikin aku gemas." },
+            { id: 174, category: "Pulang & Rumah", text: "Rasa rindu yang selalu muncul tiap kali kita terpisah kesibukan meski cuma beberapa jam." },
+            { id: 175, category: "Semangat", text: "Cara kamu menularkan energi positif ke lingkungan di sekitarmu." },
+            { id: 176, category: "Sabar & Dewasa", text: "Kemampuan kamu buat memaafkan dengan tulus dan nggak nyimpen dendam." },
+            { id: 177, category: "Momen Sederhana", text: "Ngobrol santai sambil minum teh atau kopi hangat di akhir pekan." },
+            { id: 178, category: "Perhatian Kecil", text: "Kamu selalu ngecek apakah aku udah nyaman atau belum di tempat baru." },
+            { id: 179, category: "Doa", text: "Saling mengingatkan dalam kebaikan dengan cara yang paling lembut dan penuh cinta." },
+            { id: 180, category: "Untuk Ufa", text: "Kamu bukan cuma bagian dari hidupku, tapi bagian terbaik dari seluruh perjalananku." },
+            { id: 181, category: "Keseharian", text: "Kebiasaan kamu merapikan selimut atau bantal biar istirahat kita lebih nyenyak." },
+            { id: 182, category: "Ketangguhan", text: "Keberanian kamu dalam mengambil tanggung jawab dan menyelesaikannya sampai tuntas." },
+            { id: 183, category: "Senyummu", text: "Senyum kamu dari kejauhan pas kita ketemu setelah seharian beraktivitas masing-masing." },
+            { id: 184, category: "Cerita Kita", text: "Semua bab baru dalam hidup yang terasa jauh lebih seru karena ditulis bareng kamu." },
+            { id: 185, category: "Kepercayaan", text: "Keyakinan penuh di antara kita bahwa apa pun yang terjadi, kita bakal hadapi bareng." },
+            { id: 186, category: "Kuliner Bareng", text: "Kamu selalu tahu porsi makan yang pas buat aku dan nggak pernah maksa kalau aku udah kenyang." },
+            { id: 187, category: "Partner Hidup", text: "Sama kamu, aku belajar arti komitmen yang dijalani dengan senang hati, bukan keterpaksaan." },
+            { id: 188, category: "Kehadiranmu", text: "Cuma ngelihat nama kamu muncul di layar HP aja udah cukup bikin suasana hatiku membaik." },
+            { id: 189, category: "Perjalanan", text: "Kenangan setiap kota atau tempat baru yang selalu melekat sama senyum kamu di sana." },
+            { id: 190, category: "Ketulusan", text: "Cara kamu ngehargain pemberian sekecil apa pun dari aku dengan rasa senang yang tulus." },
+            { id: 191, category: "Perhatian Kecil", text: "Kamu selalu merhatiin detail kondisi kesehatanku bahkan sebelum aku ngerasa nggak enak badan." },
+            { id: 192, category: "Ketenangan", text: "Suasana damai yang selalu tercipta setiap kali kita duduk berdampingan." },
+            { id: 193, category: "Momen Sederhana", text: "Belanja dadakan tengah malam cuma buat nyari camilan yang tiba-tiba kepikiran." },
+            { id: 194, category: "Sabar & Dewasa", text: "Kamu selalu ngasih contoh gimana caranya bersikap tenang di saat keadaan lagi mendesak." },
+            { id: 195, category: "Rasa Syukur", text: "Setiap kali ngelihat kamu tersenyum, aku ngerasa semua kerja kerasku terbayar lunas." },
+            { id: 196, category: "Keanggunan", text: "Rasa percaya diri kamu yang natural tanpa perlu pamer atau berlebihan." },
+            { id: 197, category: "Dukungan", text: "Kamu selalu ngingetin nilai-nilai baik yang aku punya pas aku lagi lupa menghargai diri sendiri." },
+            { id: 198, category: "Tawa Kita", text: "Momen pas kita ketawa sampai keluar air mata gara-gara hal yang sebenarnya nggak seberapa." },
+            { id: 199, category: "Masa Depan", text: "Semangat buat terus tumbuh dan belajar jadi pasangan yang lebih baik setiap tahunnya bareng kamu." },
+            { id: 200, category: "Untuk Ufa", text: "Alasan ke-200: karena mencintai Ufa adalah hal paling alami yang pernah aku lakukan." },
+            { id: 201, category: "Keseharian", text: "Cara kamu ngatur hal-hal kecil di rumah supaya kita berdua selalu merasa betah." },
+            { id: 202, category: "Kenyamanan", text: "Nggak ada rasa canggung sedikit pun buat cerita hal paling memalukan sekalipun ke kamu." },
+            { id: 203, category: "Perhatian Kecil", text: "Kamu selalu nyiapin air hangat atau minuman kesukaanku pas aku pulang dalam kondisi capek." },
+            { id: 204, category: "Kuliner Bareng", text: "Kebiasaan kamu nyisihin suapan terakhir yang paling enak buat aku." },
+            { id: 205, category: "Partner Hidup", text: "Kamu selalu bisa diajak bertukar pikiran secara logis sekaligus hangat secara emosional." },
+            { id: 206, category: "Senyummu", text: "Cahaya bahagia di wajah kamu setiap kali kita berhasil ngelewatin satu tantangan bareng." },
+            { id: 207, category: "Pulang & Rumah", text: "Rasa hangat setiap kali kita pulang bareng setelah seharian beraktivitas di luar." },
+            { id: 208, category: "Ketulusan", text: "Kamu selalu mendoakan kebaikan buat orang lain tanpa pernah mengharap balasan." },
+            { id: 209, category: "Momen Sederhana", text: "Duduk di samping kamu sambil ngelihatin pemandangan jalan dari balik kaca jendela." },
+            { id: 210, category: "Semangat", text: "Antusiasme kamu dalam merencanakan hal-hal kecil yang bikin hari-hari kita nggak monoton." },
+            { id: 211, category: "Sabar & Dewasa", text: "Cara kamu nungguin aku selesai cerita tanpa pernah motong pembicaraan." },
+            { id: 212, category: "Perjalanan", text: "Setiap tiket, struk, atau foto perjalanan kita yang nyimpen cerita seru berdua." },
+            { id: 213, category: "Kejujuran", text: "Ketulusan kamu dalam mengekspresikan rasa sayang lewat perhatian sehari-hari." },
+            { id: 214, category: "Kehadiranmu", text: "Kamu bikin hari-hari biasa terasa jauh lebih bermakna cuma dengan ada di dalamnya." },
+            { id: 215, category: "Perhatian Kecil", text: "Kamu selalu tahu kapan aku lagi butuh kopi atau teh buat balikin fokus." },
+            { id: 216, category: "Tawa Kita", text: "Cara kita saling niruin gaya bicara masing-masing pas lagi bercanda." },
+            { id: 217, category: "Ketangguhan", text: "Ketenangan kamu saat menghadapi perubahan rencana yang terjadi tiba-tiba." },
+            { id: 218, category: "Doa", text: "Rasa tenang karena tahu kita punya pegangan nilai dan doa yang sama dalam rumah tangga." },
+            { id: 219, category: "Kuliner Bareng", text: "Keseruan milih menu makanan lewat aplikasi sambil debat kecil mau makan apa malam ini." },
+            { id: 220, category: "Untuk Ufa", text: "Karena nama Ufa selalu jadi alasan utama di balik semangatku setiap hari." },
+            { id: 221, category: "Keseharian", text: "Kebiasaan kamu ngecek cuaca sebelum kita berangkat pergi biar kita siap sedia." },
+            { id: 222, category: "Dukungan", text: "Kamu nggak pernah meremehkan mimpi-mimpi kecil yang pernah aku ceritain ke kamu." },
+            { id: 223, category: "Ketenangan", text: "Helaan napas lega setiap kali aku udah sampai di sebelah kamu setelah macet di jalan." },
+            { id: 224, category: "Keanggunan", text: "Keramahan kamu yang tulus bikin siapa pun langsung ngerasa diterima saat ngobrol sama kamu." },
+            { id: 225, category: "Cerita Kita", text: "Bagaimana kita terus nambah koleksi kenangan manis tanpa perlu nunggu momen spesial." },
+            { id: 226, category: "Rasa Syukur", text: "Aku selalu ngerasa kaya raya setiap kali sadar punya istri sebaik dan sehangat kamu." },
+            { id: 227, category: "Momen Sederhana", text: "Berbagi earphone atau dengerin satu lagu yang sama bareng-bareng." },
+            { id: 228, category: "Perhatian Kecil", text: "Kamu selalu merhatiin kalau ada bagian bajuku yang kusut atau rambutku yang berantakan." },
+            { id: 229, category: "Partner Hidup", text: "Sama kamu, keputusan besar terasa lebih ringan karena dipikirin dan ditanggung berdua." },
+            { id: 230, category: "Kepercayaan", text: "Rasa saling percaya yang bikin hubungan kita terasa bebas tapi tetap saling menjaga." },
+            { id: 231, category: "Senyummu", text: "Senyum manis kamu di foto-foto lama kita yang sampai sekarang masih sering aku lihatin." },
+            { id: 232, category: "Kenyamanan", text: "Suasana obrolan kita yang selalu ngalir alami tanpa pernah kehabisan topik." },
+            { id: 233, category: "Sabar & Dewasa", text: "Kamu selalu bisa nempatin diri dengan tepat di berbagai situasi dan lingkungan." },
+            { id: 234, category: "Kuliner Bareng", text: "Momen berburu dessert atau es krim habis makan berat bareng kamu." },
+            { id: 235, category: "Pulang & Rumah", text: "Kehangatan rumah yang kamu bangun lewat perhatian dan kasih sayangmu setiap hari." },
+            { id: 236, category: "Ketulusan", text: "Kamu selalu berusaha ngasih yang terbaik buat orang-orang yang kamu sayangi." },
+            { id: 237, category: "Perjalanan", text: "Obrolan panjang di sepanjang perjalanan jauh yang bikin macet atau jarak nggak terasa." },
+            { id: 238, category: "Perhatian Kecil", text: "Kamu selalu ngingetin aku buat jaga pola tidur pas aku mulai keseringan begadang." },
+            { id: 239, category: "Tawa Kita", text: "Ekspresi kocak kamu pas lagi nyoba ngejelasin sesuatu tapi lupa nama bendanya." },
+            { id: 240, category: "Masa Depan", text: "Keyakinan bahwa masa depan kita bakal selalu hangat selama kita jalanin berdua." },
+            { id: 241, category: "Keseharian", text: "Cara kamu nyiapin kejutan-kejutan kecil di hari biasa yang nggak disangka-sangka." },
+            { id: 242, category: "Dukungan", text: "Kamu selalu jadi tempat pertama yang aku tuju setiap kali butuh pendapat yang jujur." },
+            { id: 243, category: "Semangat", text: "Aura positif kamu yang selalu berhasil ngusir rasa malas atau suntukku." },
+            { id: 244, category: "Momen Sederhana", text: "Nemenin kamu ngelakuin hobi atau hal-hal kecil yang bikin kamu senang." },
+            { id: 245, category: "Ketenangan", text: "Rasa damai yang langsung hadir begitu aku menggenggam tanganmu." },
+            { id: 246, category: "Ketangguhan", text: "Kamu selalu berusaha berdiri tegak dan nggak gampang nyerah pas keadaan lagi nggak mudah." },
+            { id: 247, category: "Doa", text: "Setiap amin yang kita ucapkan bareng untuk kebaikan hidup kita ke depan." },
+            { id: 248, category: "Keanggunan", text: "Kesantunan sikap kamu yang selalu ninggalin kesan baik di hati orang lain." },
+            { id: 249, category: "Perhatian Kecil", text: "Kamu selalu tahu makanan apa yang bisa langsung balikin mood-ku pas lagi capek." },
+            { id: 250, category: "Untuk Ufa", text: "250 alasan udah lewat, dan rasa sayangku ke Ufa masih terus nambah setiap harinya." },
+            { id: 251, category: "Kuliner Bareng", text: "Kebiasaan kita nyobain resep atau minuman baru di rumah meski hasilnya kadang random." },
+            { id: 252, category: "Partner Hidup", text: "Kamu selalu ngingetin aku soal prioritas utama dalam hidup saat aku mulai terlalu sibuk." },
+            { id: 253, category: "Senyummu", text: "Senyum kamu yang selalu kelihatan paling cantik di bawah cahaya matahari sore." },
+            { id: 254, category: "Kenyamanan", text: "Bisa tertawa lepas tanpa filter bareng kamu setiap hari." },
+            { id: 255, category: "Cerita Kita", text: "Semua cerita kecil dari hari-hari kita yang kalau dikumpulin jadi kisah favoritku." },
+            { id: 256, category: "Sabar & Dewasa", text: "Cara kamu ngerespons situasi sulit dengan kepala dingin dan solusi yang realistis." },
+            { id: 257, category: "Kehadiranmu", text: "Kamu bikin sepi nggak pernah lagi terasa menakutkan atau membosankan." },
+            { id: 258, category: "Rasa Syukur", text: "Bersyukur karena kita dipertemukan dalam versi terbaik untuk saling melengkapi." },
+            { id: 259, category: "Keseharian", text: "Perhatian kamu terhadap kebersihan dan kenyamanan hal-hal kecil di sekitar kita." },
+            { id: 260, category: "Kejujuran", text: "Keterbukaan hati kamu yang bikin aku selalu ngerasa dipercaya sepenuhnya." },
+            { id: 261, category: "Momen Sederhana", text: "Jalan-jalan sore keliling komplek atau taman cuma buat nyari udara segar berdua." },
+            { id: 262, category: "Perhatian Kecil", text: "Kamu selalu pastiin aku udah makan sebelum mulai aktivitas yang padat." },
+            { id: 263, category: "Tawa Kita", text: "Tatapan mata kita berdua pas nemu sesuatu yang lucu di tempat umum tanpa perlu ngomong." },
+            { id: 264, category: "Dukungan", text: "Rasa bangga yang kamu tunjukin setiap kali aku berhasil ngelewatin target kerjaku." },
+            { id: 265, category: "Perjalanan", text: "Semua rencana perjalanan kita yang masih menunggu buat kita wujudkan satu per satu." },
+            { id: 266, category: "Ketulusan", text: "Hati kamu yang nggak pernah nyimpen iri sama kebahagiaan orang lain." },
+            { id: 267, category: "Pulang & Rumah", text: "Suara kamu pas manggil namaku di rumah yang selalu terdengar menenangkan." },
+            { id: 268, category: "Kuliner Bareng", text: "Cara kamu nikmatin makanan dengan lahap yang selalu bikin aku ikut selera makan." },
+            { id: 269, category: "Partner Hidup", text: "Kita bisa berbagi tugas dan peran dengan alami tanpa perlu saling hitung-hitungan." },
+            { id: 270, category: "Untuk Ufa", text: "Karena sama kamu, hal-hal sederhana selalu berubah jadi kenangan yang mahal harganya." },
+            { id: 271, category: "Ketenangan", text: "Ket teduhan wajah kamu setiap kali aku memandangmu saat kamu lagi istirahat." },
+            { id: 272, category: "Semangat", text: "Semangat kamu buat terus memperbaiki diri dan menjaga keharmonisan kita berdua." },
+            { id: 273, category: "Perhatian Kecil", text: "Kamu selalu ingat detail kesukaanku bahkan dalam hal-hal yang paling sepele." },
+            { id: 274, category: "Keanggunan", text: "Ketenangan pembawaan kamu yang bikin suasana di sekitar selalu terasa adem." },
+            { id: 275, category: "Momen Sederhana", text: "Duduk berdua sambil ngelihatin langit malam atau lampu kota dari kejauhan." },
+            { id: 276, category: "Sabar & Dewasa", text: "Kamu selalu ngasih waktu buat aku nenangin pikiran sebelum kita bahas solusi bareng." },
+            { id: 277, category: "Kepercayaan", text: "Komitmen kita berdua untuk selalu menjaga komunikasi tetap jujur dan sehat." },
+            { id: 278, category: "Senyummu", text: "Senyum pertama kamu setiap kali kita baru ketemu setelah seharian berpisah." },
+            { id: 279, category: "Keseharian", text: "Kebiasaan kamu nyiapin keperluan kecil di tas sebelum kita keluar rumah." },
+            { id: 280, category: "Masa Depan", text: "Harapan kita buat terus sehat, bahagia, dan selalu saling menemani di setiap fase usia." },
+            { id: 281, category: "Ketangguhan", text: "Kesabaran kamu dalam ngejalanin proses hidup tanpa pernah kehilangan sisi lembutmu." },
+            { id: 282, category: "Dukungan", text: "Kamu selalu jadi pengingat terbaik pas aku mulai terlalu keras sama diriku sendiri." },
+            { id: 283, category: "Tawa Kita", text: "Momen-momen konyol berdua yang cuma kita berdua yang tahu ceritanya." },
+            { id: 284, category: "Kenyamanan", text: "Rasa betah berlama-lama ngobrol sama kamu sampai lupa waktu." },
+            { id: 285, category: "Doa", text: "Keyakinan bahwa doa-doa tulusmu adalah salah satu pelindung terbaik dalam hidupku." },
+            { id: 286, category: "Kuliner Bareng", text: "Kebiasaan kita nyari tempat ngopi yang tenang buat sekadar ngobrol santai berdua." },
+            { id: 287, category: "Perhatian Kecil", text: "Kamu selalu merhatiin kalau aku kelihatan kurang tidur dan nyuruh aku istirahat lebih awal." },
+            { id: 288, category: "Rasa Syukur", text: "Setiap kali ngelihat perjalanan kita sampai hari ini, hatiku selalu penuh rasa syukur." },
+            { id: 289, category: "Cerita Kita", text: "Semua cerita spontan yang lahir dari perjalanan-perjalanan dadakan kita." },
+            { id: 290, category: "Untuk Ufa", text: "Kamu adalah definisi nyata dari pasangan yang bukan cuma dicintai, tapi juga dikagumi." },
+            { id: 291, category: "Kehadiranmu", text: "Rasa utuh yang selalu aku rasain setiap kali kita berjalan berdampingan." },
+            { id: 292, category: "Ketulusan", text: "Ketulusan perhatian kamu yang nggak pernah minta dipuji atau dibalas." },
+            { id: 293, category: "Momen Sederhana", text: "Nonton acara favorit sambil saling komentar dan ketawa bareng." },
+            { id: 294, category: "Partner Hidup", text: "Kamu selalu bisa diajak kerja sama dengan kompak dalam kondisi apa pun." },
+            { id: 295, category: "Keseharian", text: "Cara kamu ngerawat hal-hal kecil di sekitar kita dengan penuh kasih sayang." },
+            { id: 296, category: "Sabar & Dewasa", text: "Kedewasaan kamu dalam menyikapi perbedaan karakter di antara kita." },
+            { id: 297, category: "Perjalanan", text: "Setiap momen saat kamu duduk di kursi sebelahku sepanjang perjalanan." },
+            { id: 298, category: "Perhatian Kecil", text: "Kamu selalu nanya pendapatku soal hal-hal kecil karena kamu ngehargain suaraku." },
+            { id: 299, category: "Pulang & Rumah", text: "Karena setiap pulang ke kamu selalu terasa kayak nemuin ketenangan setelah hari yang ramai." },
+            { id: 300, category: "Untuk Ufa", text: "Alasan ke-300: terima kasih udah jadi rumah paling nyaman buat hati dan pikiranku, Ufa." },
+            { id: 301, category: "Senyummu", text: "Cara senyum kamu langsung bikin suasana yang tadinya tegang jadi cair seketika." },
+            { id: 302, category: "Ketenangan", text: "Bisikan atau obrolan pelan kita sebelum lampu dimatikan di malam hari." },
+            { id: 303, category: "Kuliner Bareng", text: "Momen berbagi satu porsi camilan sambil jalan kaki santai." },
+            { id: 304, category: "Dukungan", text: "Kamu selalu ngasih ruang aman buat aku cerita soal ketakutan atau kekhawatiranku." },
+            { id: 305, category: "Keanggunan", text: "Pembawaan kamu yang lembut tapi tetap punya prinsip yang kuat." },
+            { id: 306, category: "Tawa Kita", text: "Ketawa bareng sampai perut sakit gara-gara video lucu atau cerita konyol." },
+            { id: 307, category: "Kejujuran", text: "Kamu selalu milih jujur daripada pura-pura baik-baik aja, bikin kita bisa saling jaga dengan tulus." },
+            { id: 308, category: "Semangat", text: "Cara kamu ngasih semangat lewat tindakan nyata yang sederhana tapi kena banget di hati." },
+            { id: 309, category: "Perhatian Kecil", text: "Kamu selalu tahu kalau aku lagi butuh pelukan tanpa aku perlu minta." },
+            { id: 310, category: "Masa Depan", text: "Semua mimpi sederhana yang pengin kita bangun pelan-pelan dari sekarang." },
+            { id: 311, category: "Keseharian", text: "Kebiasaan kamu nge-save foto atau info tempat seru buat kita kunjungin bareng nanti." },
+            { id: 312, category: "Kenyamanan", text: "Nggak ada rasa takut dinilai atau dihakimi setiap kali aku jujur soal perasaanku ke kamu." },
+            { id: 313, category: "Ketangguhan", text: "Kegigihan kamu dalam menjaga hal-hal baik yang udah kita bangun bareng." },
+            { id: 314, category: "Momen Sederhana", text: "Duduk berdampingan sambil masing-masing baca atau main HP, tapi sesekali saling nunjukin hal lucu." },
+            { id: 315, category: "Partner Hidup", text: "Kamu selalu bikin aku merasa kita adalah satu tim yang nggak terkalahkan." },
+            { id: 316, category: "Doa", text: "Ketulusan kita saat saling mendoakan kesehatan dan keselamatan masing-masing." },
+            { id: 317, category: "Perhatian Kecil", text: "Kamu selalu merhatiin kalau aku lupa minum atau telat makan pas lagi fokus kerja." },
+            { id: 318, category: "Rasa Syukur", text: "Nggak pernah ada penyesalan sedikit pun sejak hari aku mutusin buat serius sama kamu." },
+            { id: 319, category: "Cerita Kita", text: "Setiap momen saat kita nostalgia soal masa-masa awal kenal dulu." },
+            { id: 320, category: "Untuk Ufa", text: "Karena bersama Tufatul Maidah, aku belajar bahwa mencintai adalah perjalanan yang indah." },
+            { id: 321, category: "Sabar & Dewasa", text: "Cara kamu meredam ego demi menjaga kehangatan hubungan kita tetap utuh." },
+            { id: 322, category: "Kuliner Bareng", text: "Antusiasme kamu nyobain makanan rumahan yang kita masak bareng." },
+            { id: 323, category: "Kehadiranmu", text: "Kamu selalu berhasil bikin hari yang berat terasa jauh lebih ringan buat dijalani." },
+            { id: 324, category: "Ketulusan", text: "Kasih sayang kamu yang konsisten, nggak cuma pas lagi senang tapi juga pas lagi sulit." },
+            { id: 325, category: "Perjalanan", text: "Semua peta kenangan yang udah dan bakal terus kita tandai bareng di masa depan." },
+            { id: 326, category: "Senyummu", text: "Senyum manis kamu yang selalu jadi pemandangan favoritku di setiap suasana." },
+            { id: 327, category: "Keseharian", text: "Perhatian kecilmu di pagi hari sebelum kita mulai aktivitas masing-masing." },
+            { id: 328, category: "Kepercayaan", text: "Rasa tenang karena tahu hati kita selalu saling menjaga meski sedang berjauhan." },
+            { id: 329, category: "Momen Sederhana", text: "Ngobrolin hal-hal sederhana sambil nunggu pesanan makanan datang." },
+            { id: 330, category: "Dukungan", text: "Kamu selalu ngingetin aku buat bersyukur atas pencapaian-pencapaian kecil yang sering aku lewatin." },
+            { id: 331, category: "Tawa Kita", text: "Humor receh kita yang selalu berhasil nyembuhin rasa capek setelah seharian beraktivitas." },
+            { id: 332, category: "Ketenangan", text: "Suara napas tenang kamu pas udah tertidur nyenyak di sebelahku." },
+            { id: 333, category: "Perhatian Kecil", text: "Kamu selalu peka sama perubahan kecil di wajah atau nada suaraku." },
+            { id: 334, category: "Keanggunan", text: "Kelembutan hati kamu yang selalu terpancar dari cara kamu memperlakukan sesama." },
+            { id: 335, category: "Pulang & Rumah", text: "Karena setiap langkahku keluar rumah selalu punya satu tujuan pulang yang pasti: kamu." },
+            { id: 336, category: "Partner Hidup", text: "Kamu bukan cuma istri, tapi juga sahabat terbaik yang selalu ada di segala musim." },
+            { id: 337, category: "Semangat", text: "Inspirasi yang selalu aku dapet setiap kali ngelihat kesungguhan kamu dalam berbuat baik." },
+            { id: 338, category: "Kenyamanan", text: "Rasa bebas buat jadi diri sendiri seutuhnya tanpa pernah takut kehilangan penerimaanmu." },
+            { id: 339, category: "Kuliner Bareng", text: "Semua tempat makan sederhana yang terasa bintang lima karena aku makan bareng kamu." },
+            { id: 340, category: "Untuk Ufa", text: "Kamu adalah alasan kenapa aku selalu pengin jadi versi terbaik dari diriku sendiri." },
+            { id: 341, category: "Keseharian", text: "Kebiasaan kamu mastiin semuanya aman dan nyaman sebelum kita beristirahat." },
+            { id: 342, category: "Sabar & Dewasa", text: "Kesabaran kamu dalam mendengarkan dan memahami sudut pandangku setiap kali kita berdiskusi." },
+            { id: 343, category: "Ketangguhan", text: "Kekuatan hati kamu yang diam-diam sering jadi penopang utama di saat-saat penting." },
+            { id: 344, category: "Momen Sederhana", text: "Jalan berdua sore hari sambil menikmati langit senja dan obrolan ringan." },
+            { id: 345, category: "Doa", text: "Setiap doa baik yang diam-diam kamu panjatkan untuk kelancaran urusanku." },
+            { id: 346, category: "Perhatian Kecil", text: "Kamu selalu tahu cara bikin aku ngerasa diperhatiin lewat hal-hal yang nggak terduga." },
+            { id: 347, category: "Cerita Kita", text: "Perjalanan cinta kita yang nggak perlu dibuat-buat tapi selalu terasa hangat dan nyata." },
+            { id: 348, category: "Rasa Syukur", text: "Nggak ada hadiah terindah dalam hidupku selain dipertemukan dan dipersatukan denganmu." },
+            { id: 349, category: "Kejujuran", text: "Ketulusan cinta kamu yang nggak butuh banyak kata besar, tapi terasa di setiap tindakan." },
+            { id: 350, category: "Masa Depan", text: "Rasa tidak sabar buat ngelewatin tahun-tahun berikutnya dengan tetap menggenggam tanganmu." },
+            { id: 351, category: "Senyummu", text: "Senyum kamu yang selalu berhasil bikin hatiku adem di tengah riuhnya dunia." },
+            { id: 352, category: "Dukungan", text: "Keyakinan kamu padaku yang selalu jadi alasan aku berani melangkah lebih jauh." },
+            { id: 353, category: "Tawa Kita", text: "Setiap momen tawa kita yang selalu pengin aku ulang berkali-kali." },
+            { id: 354, category: "Perjalanan", text: "Setiap langkah yang kita tempuh bareng, dari jarak terdekat sampai perjalanan terjauh." },
+            { id: 355, category: "Ketulusan", text: "Hati kamu yang bersih dan penuh kasih sayang dalam merawat hubungan kita." },
+            { id: 356, category: "Ketenangan", text: "Rasa damai yang cuma bisa aku temuin saat berada di dekat kamu." },
+            { id: 357, category: "Perhatian Kecil", text: "Kepedulian kamu terhadap hal-hal kecil yang bikin hari-hariku berjalan jauh lebih mudah." },
+            { id: 358, category: "Partner Hidup", text: "Karena sama kamu, aku ngerti arti sebenarnya dari kata 'seiring sejalan'." },
+            { id: 359, category: "Kehadiranmu", text: "Kehadiranmu di hidupku adalah jawaban dari banyak doa yang dulu cuma berani aku bisikkan." },
+            { id: 360, category: "Pulang & Rumah", text: "Karena sejauh apa pun aku melangkah, kamu akan selalu jadi tempat pulangnya." },
+            { id: 361, category: "Hari Ini & Nanti", text: "Bukan cuma buat hari ini atau tahun ini, tapi buat seluruh sisa waktu yang kita punya." },
+            { id: 362, category: "Rasa Syukur", text: "Terima kasih udah jadi istri, sahabat, dan tempat cerita terbaik dalam hidupku." },
+            { id: 363, category: "Untuk Ufa", text: "Karena setelah 362 alasan sebelumnya, aku masih selalu nemuin alasan baru buat jatuh cinta lagi sama kamu setiap hari." },
+            { id: 364, category: "Untuk Ufa", text: "Alasan ke-364: Karena kamu adalah Tufatul Maidah—satu-satunya orang yang bikin aku bersyukur menjadi diriku sendiri. Aku sayang kamu, hari ini dan seterusnya. — Gozi" }
+        ];
+
+        // State Aplikasi
+        let currentIndex = 0;
+        let seenIndices = new Set([0]);
+        let favorites = [];
+        const STORAGE_FAV_KEY = 'ufa_reason_favorites_v2';
+        const STORAGE_THEME_KEY = 'ufa_reason_theme_v1';
+        const STORAGE_SEEN_KEY = 'ufa_reason_seen_v1';
+
+        // Inisialisasi saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+            loadSavedTheme();
+            loadFavorites();
+            loadSeenProgress();
+            renderReason(currentIndex, false);
+        });
+
+        // Pengaturan Tema Warna
+        function setTheme(themeName) {
+            document.documentElement.setAttribute('data-theme', themeName);
+            localStorage.setItem(STORAGE_THEME_KEY, themeName);
+
+            document.querySelectorAll('[data-theme-btn]').forEach(btn => {
+                if (btn.getAttribute('data-theme-btn') === themeName) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+        }
+
+        function loadSavedTheme() {
+            const savedTheme = localStorage.getItem(STORAGE_THEME_KEY);
+            if (savedTheme && ['pink', 'blue', 'white', 'black'].includes(savedTheme)) {
+                setTheme(savedTheme);
+            }
+        }
+
+        // Simpan & Muat Progres Alasan yang Sudah Dibaca
+        function loadSeenProgress() {
+            try {
+                const savedSeen = localStorage.getItem(STORAGE_SEEN_KEY);
+                if (savedSeen) {
+                    const parsed = JSON.parse(savedSeen);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        seenIndices = new Set(parsed.filter(i => i >= 0 && i < reasonsData.length));
+                        const lastSeen = parsed[parsed.length - 1];
+                        if (typeof lastSeen === 'number' && lastSeen >= 0 && lastSeen < reasonsData.length) {
+                            currentIndex = lastSeen;
+                        }
+                    }
+                }
+            } catch (e) {
+                seenIndices = new Set([0]);
+            }
+        }
+
+        function saveSeenProgress() {
+            try {
+                localStorage.setItem(STORAGE_SEEN_KEY, JSON.stringify(Array.from(seenIndices)));
+            } catch (e) {
+                // Abaikan jika storage penuh
+            }
+        }
+
+        function resetProgress() {
+            seenIndices = new Set([currentIndex]);
+            saveSeenProgress();
+            renderReason(currentIndex, false);
+            filterJumpList();
+            showToast('Progres baca direset ke awal ✨');
+        }
+
+        // Render Alasan ke Layar
+        function renderReason(index, animate = true) {
+            const textEl = document.getElementById('reasonText');
+            const counterEl = document.getElementById('reasonCounter');
+            const categoryEl = document.getElementById('reasonCategory');
+            const reason = reasonsData[index];
+
+            if (animate) {
+                textEl.classList.add('quote-exit');
+                setTimeout(() => {
+                    textEl.textContent = reason.text;
+                    categoryEl.textContent = reason.category;
+                    counterEl.textContent = `Alasan #${reason.id} dari ${reasonsData.length}`;
+                    updateFavoriteButtonUI();
+
+                    textEl.classList.remove('quote-exit');
+                    textEl.classList.add('quote-enter');
+                    
+                    requestAnimationFrame(() => {
+                        requestAnimationFrame(() => {
+                            textEl.classList.remove('quote-enter');
+                        });
+                    });
+                }, 220);
+            } else {
+                textEl.textContent = reason.text;
+                categoryEl.textContent = reason.category;
+                counterEl.textContent = `Alasan #${reason.id} dari ${reasonsData.length}`;
+                updateFavoriteButtonUI();
+            }
+        }
+
+        // Acak Alasan Berikutnya Tanpa Pengulangan Sampai 364 Terbaca
+        function generateNextReason(event) {
+            if (event) {
+                spawnParticles(event);
+            }
+
+            let availableIndices = [];
+            for (let i = 0; i < reasonsData.length; i++) {
+                if (!seenIndices.has(i)) {
+                    availableIndices.push(i);
+                }
+            }
+
+            if (availableIndices.length === 0) {
+                seenIndices.clear();
+                showToast('Selamat! Semua 364 alasan sudah terbaca ❤️');
+                for (let i = 0; i < reasonsData.length; i++) {
+                    if (i !== currentIndex) availableIndices.push(i);
+                }
+            }
+
+            const randomPick = availableIndices[Math.floor(Math.random() * availableIndices.length)];
+            currentIndex = randomPick;
+            seenIndices.add(currentIndex);
+            saveSeenProgress();
+            renderReason(currentIndex, true);
+        }
+
+        // Quick Jump & Search Modal (1 - 364)
+        function openJumpModal() {
+            const modal = document.getElementById('jumpModal');
+            document.getElementById('jumpSearchInput').value = '';
+            filterJumpList();
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeJumpModal() {
+            const modal = document.getElementById('jumpModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function filterJumpList() {
+            const query = document.getElementById('jumpSearchInput').value.trim().toLowerCase();
+            const listEl = document.getElementById('jumpResultsList');
+            const progressEl = document.getElementById('seenProgressText');
+
+            progressEl.textContent = `Sudah dibaca: ${seenIndices.size} / ${reasonsData.length} alasan`;
+
+            let filtered = reasonsData;
+            if (query) {
+                filtered = reasonsData.filter(item =>
+                    item.id.toString() === query ||
+                    `#${item.id}` === query ||
+                    item.text.toLowerCase().includes(query) ||
+                    item.category.toLowerCase().includes(query)
+                );
+            }
+
+            if (filtered.length === 0) {
+                listEl.innerHTML = `<p class="text-center text-xs py-8" style="color: var(--text-muted);">Tidak ditemukan alasan dengan kata kunci "${query}".</p>`;
+                return;
+            }
+
+            listEl.innerHTML = filtered.slice(0, 80).map(item => {
+                const isCurrent = reasonsData[currentIndex].id === item.id;
+                const isSeen = seenIndices.has(item.id - 1);
+                return `
+                    <button onclick="jumpToReason(${item.id - 1})" class="w-full text-left p-3 rounded-2xl border transition flex items-start justify-between gap-2.5 cursor-pointer hover:opacity-90" style="background: ${isCurrent ? 'var(--accent-soft)' : 'transparent'}; border-color: var(--card-border);">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-2 mb-1">
+                                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent-primary);">#${item.id}</span>
+                                <span class="text-[11px]" style="color: var(--text-muted);">${item.category}</span>
+                                ${isSeen ? '<span class="text-[10px] opacity-60">✓</span>' : ''}
+                            </div>
+                            <p class="font-serif-quote text-xs leading-relaxed line-clamp-2" style="color: var(--text-primary);">${item.text}</p>
+                        </div>
+                    </button>
+                `;
+            }).join('') + (filtered.length > 80 ? `<p class="text-center text-[11px] py-2" style="color: var(--text-muted);">Menampilkan 80 dari ${filtered.length} hasil. Ketik nomor (1–364) atau kata kunci untuk menyaring.</p>` : '');
+        }
+
+        function jumpToReason(index) {
+            currentIndex = index;
+            seenIndices.add(currentIndex);
+            saveSeenProgress();
+            renderReason(currentIndex, true);
+            closeJumpModal();
+        }
+
+        // Efek Partikel Hati & Kilau Lembut saat Tombol Ditekan
+        function spawnParticles(event) {
+            const rect = event.currentTarget.getBoundingClientRect();
+            const centerX = rect.left + rect.width / 2;
+            const centerY = rect.top + rect.height / 2;
+            const symbols = ['♥', '✦', '♥', '✨'];
+
+            for (let i = 0; i < 6; i++) {
+                const particle = document.createElement('span');
+                particle.className = 'floating-particle text-sm sm:text-base select-none';
+                particle.textContent = symbols[i % symbols.length];
+
+                const offsetX = (Math.random() - 0.5) * 140;
+                const offsetY = (Math.random() - 0.5) * 20;
+                particle.style.left = `${centerX + offsetX}px`;
+                particle.style.top = `${centerY + offsetY}px`;
+                particle.style.animationDuration = `${1.1 + Math.random() * 0.5}s`;
+
+                document.body.appendChild(particle);
+                setTimeout(() => particle.remove(), 1600);
+            }
+        }
+
+        // Manajemen Favorit (localStorage)
+        function loadFavorites() {
+            try {
+                const saved = localStorage.getItem(STORAGE_FAV_KEY);
+                favorites = saved ? JSON.parse(saved) : [];
+            } catch (e) {
+                favorites = [];
+            }
+            updateFavCountBadge();
+        }
+
+        function saveFavorites() {
+            try {
+                localStorage.setItem(STORAGE_FAV_KEY, JSON.stringify(favorites));
+            } catch (e) {
+                // Abaikan jika storage penuh
+            }
+            updateFavCountBadge();
+        }
+
+        function toggleFavoriteCurrent() {
+            const currentReason = reasonsData[currentIndex];
+            const existingIndex = favorites.indexOf(currentReason.id);
+            const favIcon = document.getElementById('favIcon');
+
+            if (existingIndex > -1) {
+                favorites.splice(existingIndex, 1);
+                showToast('Dihapus dari favorit');
+            } else {
+                favorites.push(currentReason.id);
+                favIcon.classList.remove('heart-pop');
+                void favIcon.offsetWidth; // trigger reflow
+                favIcon.classList.add('heart-pop');
+                showToast('Disimpan ke Favorit Ufa ❤️');
+            }
+
+            saveFavorites();
+            updateFavoriteButtonUI();
+        }
+
+        function updateFavoriteButtonUI() {
+            const currentReason = reasonsData[currentIndex];
+            const isFav = favorites.includes(currentReason.id);
+            const favIcon = document.getElementById('favIcon');
+            const favLabel = document.getElementById('favBtnLabel');
+
+            if (isFav) {
+                favIcon.setAttribute('fill', 'currentColor');
+                favIcon.style.color = 'var(--accent-primary)';
+                favLabel.textContent = 'Tersimpan';
+            } else {
+                favIcon.setAttribute('fill', 'none');
+                favIcon.style.color = 'currentColor';
+                favLabel.textContent = 'Simpan Favorit';
+            }
+        }
+
+        function updateFavCountBadge() {
+            document.getElementById('favCountBadge').textContent = favorites.length;
+        }
+
+        // Modal Daftar Favorit
+        function toggleFavoritesModal(show) {
+            const modal = document.getElementById('favoritesModal');
+            if (show) {
+                renderFavoritesList();
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            } else {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function renderFavoritesList() {
+            const listEl = document.getElementById('favoritesList');
+            if (favorites.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-10 px-4">
+                        <p class="text-sm font-medium mb-1" style="color: var(--text-secondary);">Belum ada alasan yang disimpan</p>
+                        <p class="text-xs" style="color: var(--text-muted);">Tekan tombol "Simpan Favorit" pada alasan yang paling Ufa suka ya.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const favItems = reasonsData.filter(item => favorites.includes(item.id));
+            listEl.innerHTML = favItems.map(item => `
+                <div class="p-3.5 rounded-2xl border flex items-start justify-between gap-3" style="background: var(--accent-soft); border-color: var(--card-border);">
+                    <p class="font-serif-quote text-sm leading-relaxed" style="color: var(--text-primary);">"${item.text}"</p>
+                    <button onclick="removeFavoriteById(${item.id})" class="p-1.5 rounded-lg opacity-65 hover:opacity-100 shrink-0 cursor-pointer" title="Hapus">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                        </svg>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function removeFavoriteById(id) {
+            favorites = favorites.filter(favId => favId !== id);
+            saveFavorites();
+            renderFavoritesList();
+            updateFavoriteButtonUI();
+        }
+
+        // Salin Teks ke Clipboard (Kompatibel dengan Mobile & iFrame)
+        function copyCurrentReason() {
+            const text = `"${reasonsData[currentIndex].text}" — Untuk Ufa, dari Gozi`;
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Alasan berhasil disalin ✨');
+            } catch (err) {
+                showToast('Gagal menyalin teks');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Toast Feedback
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-2');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+            }, 2000);
+        }
+
+        // Tutup modal jika klik di luar area kartu
+        document.getElementById('favoritesModal').addEventListener('click', (e) => {
+            if (e.target.id === 'favoritesModal') {
+                toggleFavoritesModal(false);
+            }
+        });
+
+        document.getElementById('jumpModal').addEventListener('click', (e) => {
+            if (e.target.id === 'jumpModal') {
+                closeJumpModal();
+            }
+        });
+    </script>
+</body>
+</html>
